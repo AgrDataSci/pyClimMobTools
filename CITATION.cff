@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use pyClimMobTools, please cite the ClimMob paper, the R package ClimMobTools, which it ports, and this software."
+title: "pyClimMobTools: API client for the ClimMob platform in Python"
+version: 1.9.0.0
+license: MIT
+repository-code: "https://github.com/AgrDataSci/pyClimMobTools"
+authors:
+  - family-names: de Sousa
+    given-names: Kauê
+    orcid: "https://orcid.org/0000-0002-7571-7845"
+keywords: [ClimMob, tricot, on-farm trials, citizen science, experimental design, maniva, Python]
+references:
+  - type: software
+    title: "ClimMobTools: API Client for the 'ClimMob' Platform"
+    authors:
+      - family-names: de Sousa
+        given-names: Kauê
+      - family-names: van Etten
+        given-names: Jacob
+      - family-names: Madriz
+        given-names: Brandon
+    version: 1.9.0
+    doi: "10.5281/zenodo.6135962"
+    repository-code: "https://github.com/AgrDataSci/ClimMobTools"
+  - type: article
+    title: "ClimMob: Software to support experimental citizen science in agriculture"
+    authors:
+      - family-names: Quirós
+        given-names: Carlos
+      - family-names: de Sousa
+        given-names: Kauê
+      - family-names: Steinke
+        given-names: Jonathan
+      - family-names: Madriz
+        given-names: Brandon
+      - family-names: Laporte
+        given-names: Marie-Angélique
+      - family-names: Arnaud
+        given-names: Elizabeth
+      - family-names: Manners
+        given-names: Rhys
+      - family-names: Ortiz-Crespo
+        given-names: Berta
+      - family-names: Müller
+        given-names: Anna
+      - family-names: van Etten
+        given-names: Jacob
+    journal: "Computers and Electronics in Agriculture"
+    volume: 217
+    start: 108539
+    year: 2024
+    doi: "10.1016/j.compag.2023.108539"
