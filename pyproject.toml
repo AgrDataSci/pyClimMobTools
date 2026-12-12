@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyclimmobtools"
+version = "1.9.0.0"
+description = "API client for the ClimMob platform, a Python port of the R package ClimMobTools"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kauê de Sousa" }]
+dependencies = ["numpy>=1.22", "pandas>=1.4", "requests>=2.25"]
+keywords = ["tricot", "ClimMob", "on-farm trials", "crop variety", "citizen science", "maniva"]
+
+[project.optional-dependencies]
+rankings = ["pyplackettluce @ git+https://github.com/AgrDataSci/pyPlackettLuce"]
+test = ["pytest", "pyplackettluce @ git+https://github.com/AgrDataSci/pyPlackettLuce"]
+
+[project.urls]
+Homepage = "https://github.com/AgrDataSci/pyClimMobTools"
+"R package" = "https://github.com/AgrDataSci/ClimMobTools"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
