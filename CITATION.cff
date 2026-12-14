@@ -4,6 +4,7 @@ title: "pyClimMobTools: API client for the ClimMob platform in Python"
 version: 1.9.0.0
 license: MIT
 repository-code: "https://github.com/AgrDataSci/pyClimMobTools"
+doi: "10.5281/zenodo.25200219"
 authors:
   - family-names: de Sousa
     given-names: Kauê
