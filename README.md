@@ -1,6 +1,7 @@
 # pyClimMobTools
 
 <!-- badges: start -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25200219.svg)](https://doi.org/10.5281/zenodo.25200219)
 [![tests](https://github.com/AgrDataSci/pyClimMobTools/actions/workflows/tests.yml/badge.svg)](https://github.com/AgrDataSci/pyClimMobTools/actions/workflows/tests.yml)
 [![Project Status: WIP](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
@@ -41,6 +42,10 @@ ClimMobTools is the work of **Kauê de Sousa, Jacob van Etten and Brandon Madriz
 `rankTricot()` and `exportTricotRanks()` build rankings with [pyPlackettLuce](https://github.com/AgrDataSci/pyPlackettLuce), the port of PlackettLuce by Heather Turner, Ioannis Kosmidis, David Firth and Jacob van Etten. Rankings are analysed with [pygosset](https://github.com/AgrDataSci/pygosset).
 
 pyClimMobTools is part of the analysis layer of [maniva](https://github.com/AgrDataSci/maniva), an open commons for agricultural research. It reads ClimMob data in Python, for people and AI agents that cannot run R.
+
+Cite this port as
+
+> de Sousa, K. (2026). pyClimMobTools. API client for the ClimMob platform in Python. Version 1.9.0.0. Zenodo. <https://doi.org/10.5281/zenodo.25200219>
 
 ## Install
 
