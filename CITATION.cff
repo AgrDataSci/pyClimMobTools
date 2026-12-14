@@ -8,6 +8,7 @@ authors:
   - family-names: de Sousa
     given-names: Kauê
     orcid: "https://orcid.org/0000-0002-7571-7845"
+    affiliation: "Bioversity International"
 keywords: [ClimMob, tricot, on-farm trials, citizen science, experimental design, maniva, Python]
 references:
   - type: software

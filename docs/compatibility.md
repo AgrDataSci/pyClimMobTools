@@ -38,16 +38,16 @@ The fixtures run every function on the simulated maize project of ClimMob-analys
 
 ## Behaviours kept from R
 
-These look like bugs in ClimMobTools 1.9.0. The port keeps them so that results agree with R, and will change only after the R package does.
+These are bugs in ClimMobTools 1.9.0, filed as issues in the R repository. The port keeps them so that results agree with R, and will change only after the R package does.
 
 | Function | Behaviour in R and in the port | Effect |
 |---|---|---|
-| `exportBlockData()` | The points come from the registration data and the table from the packages, so a project with packages that were never registered stops with "replacement has 119 rows, data has 121" | No block data for projects with unregistered packages |
-| internal `.get_trial_coordinates()` | A point at (0, 0) gets its longitude set to NA, but the second test then sees NA and keeps the latitude at 0 | The bounding box of `exportTrialMetadata()` can take 0 as ymin or ymax. Displaced points are not affected, since a missing longitude drops the point |
-| `getProjectProgress()` | `interval_in_days` is 1 for the registration and 0 for every assessment, and the table is sorted by it | The registration comes last, and the intervals that ClimMob reports are not used |
-| `getTraitList()` | The suffix is removed with `gsub()` anywhere in the name, not only at the end | A trait such as `harvest_postharvest_pos` becomes `harvesttharvest` and the function stops with "undefined columns selected" |
-| `exportTricotRanks()` | A trait label without an underscore gets the moment from the label and `NA_` before the trait | Only with custom `trait_labels` |
-| `rankTricot()` with `additional_rank` | A missing comparison with the local item stops with "NAs are not allowed in subscripted assignments", since the check that should explain it does nothing | A cryptic error instead of a clear one |
+| `exportBlockData()` ([#26](https://github.com/AgrDataSci/ClimMobTools/issues/26)) | The points come from the registration data and the table from the packages, so a project with packages that were never registered stops with "replacement has 119 rows, data has 121" | No block data for projects with unregistered packages |
+| internal `.get_trial_coordinates()` ([#27](https://github.com/AgrDataSci/ClimMobTools/issues/27)) | A point at (0, 0) gets its longitude set to NA, but the second test then sees NA and keeps the latitude at 0 | The bounding box of `exportTrialMetadata()` can take 0 as ymin or ymax. Displaced points are not affected, since a missing longitude drops the point |
+| `getProjectProgress()` ([#28](https://github.com/AgrDataSci/ClimMobTools/issues/28)) | `interval_in_days` is 1 for the registration and 0 for every assessment, and the table is sorted by it | The registration comes last, and the intervals that ClimMob reports are not used |
+| `getTraitList()` ([#29](https://github.com/AgrDataSci/ClimMobTools/issues/29)) | The suffix is removed with `gsub()` anywhere in the name, not only at the end | A trait such as `harvest_postharvest_pos` becomes `harvesttharvest` and the function stops with "undefined columns selected" |
+| `exportTricotRanks()` ([#30](https://github.com/AgrDataSci/ClimMobTools/issues/30)) | A trait label without an underscore gets the moment from the label and `NA_` before the trait | Only with custom `trait_labels` |
+| `rankTricot()` with `additional_rank` ([#31](https://github.com/AgrDataSci/ClimMobTools/issues/31)) | A missing comparison with the local item stops with "NAs are not allowed in subscripted assignments", since the check that should explain it does nothing | A cryptic error instead of a clear one |
 
 ## Other differences
 

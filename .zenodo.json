@@ -1,0 +1,52 @@
+{
+  "title": "pyClimMobTools. API client for the ClimMob platform in Python",
+  "upload_type": "software",
+  "version": "1.9.0.0",
+  "description": "<p>A Python port of the R package ClimMobTools 1.9.0 by Kauê de Sousa, Jacob van Etten and Brandon Madriz. It mirrors the functions, arguments, defaults and results of the R package and is tested against values computed in R. Known differences are listed in docs/compatibility.md and R counterparts in docs/r-to-python.md. Please cite the R package, which this software ports, together with this software.</p><p>Part of the analysis layer of maniva, an open commons for agricultural research (<a href=\"https://doi.org/10.5281/zenodo.24011051\">10.5281/zenodo.24011051</a>), for people and AI assistants that cannot run R. Repository: <a href=\"https://github.com/AgrDataSci/pyClimMobTools\">github.com/AgrDataSci/pyClimMobTools</a>.</p>",
+  "creators": [
+    {
+      "name": "de Sousa, Kauê",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-7571-7845"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "ClimMob",
+    "tricot",
+    "on-farm trials",
+    "citizen science",
+    "experimental design",
+    "maniva",
+    "Python"
+  ],
+  "notes": "Funding: CGIAR Digital Transformation Accelerator, package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 4.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AgrDataSci/pyClimMobTools",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24011051",
+      "relation": "isPartOf",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.6135962",
+      "relation": "isDerivedFrom",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.1016/j.compag.2023.108539",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}
